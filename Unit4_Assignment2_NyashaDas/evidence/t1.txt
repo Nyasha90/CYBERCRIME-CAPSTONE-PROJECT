@@ -1,0 +1,26 @@
+$ mkfs.vfat -F 16 -s 8 -S 512 -n FORENSIC disk.img
+$ fsstat disk.img | head -24
+FILE SYSTEM INFORMATION
+--------------------------------------------
+File System Type: FAT16
+
+OEM Name: mkfs.fat
+Volume ID: 0x65d69d87
+Volume Label (Boot Sector): FORENSIC   
+Volume Label (Root Directory): FORENSIC   
+File System Type Label: FAT16   
+
+Sectors before file system: 0
+
+File System Layout (in sectors)
+Total Range: 0 - 65535
+* Reserved: 0 - 7
+** Boot Sector: 0
+* FAT 0: 8 - 39
+* FAT 1: 40 - 71
+* Data Area: 72 - 65535
+** Root Directory: 72 - 103
+** Cluster Area: 104 - 65535
+
+METADATA INFORMATION
+--------------------------------------------

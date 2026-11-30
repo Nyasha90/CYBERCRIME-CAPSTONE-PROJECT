@@ -1,0 +1,31 @@
+$ fls -r -a disk.img
+r/r 3:	FORENSIC    (Volume Label Entry)
+r/r 4:	REPORT.TXT
+r/r 5:	NOTES.TXT
+v/v 1047427:	$MBR
+v/v 1047428:	$FAT1
+
+$ istat disk.img 4
+Directory Entry: 4
+Allocated
+File Attributes: File, Archive
+Size: 1092
+Name: REPORT.TXT
+
+Directory Entry Times:
+Created:	2026-11-30 04:06:52 (UTC)
+
+Sectors:
+104 105 106 0 0 0 0 0 
+
+$ istat disk.img 5
+Directory Entry: 5
+Allocated
+File Attributes: File, Archive
+Size: 5400
+Name: NOTES.TXT
+Created:	2026-11-30 04:06:52 (UTC)
+
+Sectors:
+112 113 114 115 116 117 118 119 
+120 121 122 0 0 0 0 0 

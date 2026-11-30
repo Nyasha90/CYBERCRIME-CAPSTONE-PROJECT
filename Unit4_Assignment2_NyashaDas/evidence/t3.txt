@@ -1,0 +1,14 @@
+$ icat -s disk.img 5 > notes_with_slack.bin
+$ xxd -s 5376 -l 80 notes_with_slack.bin
+00001500: 7320 7632 2e20 4d65 6574 696e 6720 6e6f  s v2. Meeting no
+00001510: 7465 7320 7632 2e20 4163 636f 756e 7420  tes v2. Account 
+00001520: 3434 3231 2d39 3938 372d 3131 3032 2e20  4421-9987-1102. 
+00001530: 434f 4e46 4944 454e 5449 414c 3a20 5072  CONFIDENTIAL: Pr
+00001540: 6f6a 6563 7420 4661 6c63 6f6e 2062 7564  oject Falcon bud
+
+$ grep -a -o "CONFIDENTIAL[^.]*\." notes_with_slack.bin | head -2
+CONFIDENTIAL: Project Falcon budget approved.
+CONFIDENTIAL: Project Falcon budget approved.
+
+$ sha256sum disk.img
+79990c5595ad909f9c67d66398d5c98d7657f070875dac8e46dac1d02fcbf94c
